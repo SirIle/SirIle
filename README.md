@@ -24,6 +24,7 @@ Previously Emerging Technology Nordics Lead at Accenture. Tampere University of 
 
 - 📝 [Blog](https://sirile.github.io) — Technical writing on agents, cloud, and architecture
 - 💼 [LinkedIn](https://www.linkedin.com/in/ilkka-anttonen/)
+- 🦋 [Bluesky](https://bsky.app/profile/sirile.bsky.social)
 
 ---
 
